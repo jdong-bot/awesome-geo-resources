@@ -73,7 +73,6 @@ Unlike traditional SEO that targets keyword rankings on Google, GEO focuses on:
 
 | Tool | Website | Description |
 |------|---------|-------------|
-| AppliedAgents AI Visibility Checker | [appliedagents.com.au](https://www.appliedagents.com.au/ai-visibility-checker/) | Compares the local businesses named and the pages cited across six sample customer questions using OpenAI web search. |
 | **GetCiteFlow** | [getciteflow.ai](https://www.getciteflow.ai) | 🔥 AI Visibility Scanner + Enterprise brand optimization |
 | EchoRank | [echorank.com](https://echorank.com) | Free GEO checker and AI search visibility toolkit with llms.txt generator & citation gap analysis |
 | Profound | [profound.co](https://profound.co) | AI search performance monitoring |
@@ -81,6 +80,7 @@ Unlike traditional SEO that targets keyword rankings on Google, GEO focuses on:
 | Peec AI | [peec.ai](https://peec.ai) | AI-driven SEO analytics |
 | MarketMuse | [marketmuse.com](https://marketmuse.com) | Content intelligence & AI optimization |
 | Writer | [writer.com](https://writer.com) | Enterprise AI platform with GEO features |
+| AppliedAgents AI Visibility Checker | [appliedagents.com.au](https://www.appliedagents.com.au/ai-visibility-checker/) | Compares the local businesses named and the pages cited across six sample customer questions using OpenAI web search. |
 
 ### 📊 AI Visibility Scanner
 
